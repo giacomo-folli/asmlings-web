@@ -62,6 +62,7 @@
         "softwareVersion": "0.1.12",
         "description": "A lightweight, interactive educational sandbox with 37 Intel 8086 assembly exercises powered by a Rust and Unicorn Engine emulator runner.",
         "url": "https://giacomo-folli.github.io/asmlings/",
+        "logo": "https://giacomo-folli.github.io/asmlings/logo.svg",
         "image": "https://opengraph.githubassets.com/fe856b963bf9a790f7439df5a74e3f7c4bbe4bf23bca080b8da80c643833fd64/giacomo-folli/asmlings",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Windows, macOS, Linux",
@@ -155,8 +156,8 @@
   }
   </script>
 
-  <!-- ── Favicon (inline SVG as data URI) ── -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c0e0f'/><text x='5' y='24' font-size='21' fill='%2339ff87' font-family='monospace'>⚙</text></svg>" />
+  <!-- ── Favicon ── -->
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -316,6 +317,7 @@
     }
 
     .nav-logo .dim { color: var(--text-dim); }
+    .logo-mark { display: block; flex-shrink: 0; }
 
     .nav-links {
       display: flex;
@@ -1473,6 +1475,9 @@
       font-size: 0.86rem;
       font-weight: 700;
       color: var(--green);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
     }
 
     .footer-meta {
@@ -1563,7 +1568,7 @@
 
 <!-- NAV -->
 <nav aria-label="Primary navigation">
-  <a href="#" class="nav-logo" aria-label="ASMLings home"><span>⚙</span><span>ASM<span class="dim">lings</span></span></a>
+  <a href="#" class="nav-logo" aria-label="ASMLings home"><img src="logo.svg" alt="" width="24" height="24" class="logo-mark" /><span>ASM<span class="dim">lings</span></span></a>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
   <ul class="nav-links" id="navLinks">
     <li><a href="#for-who">Audience</a></li>
@@ -1997,7 +2002,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo">⚙ ASMLings</div>
+  <div class="footer-logo"><img src="logo.svg" alt="" width="20" height="20" class="logo-mark" /><span>ASMLings</span></div>
   <ul class="footer-links">
     <li><a href="https://github.com/giacomo-folli/asmlings" target="_blank" rel="noopener noreferrer">GitHub</a></li>
     <li><a href="https://crates.io/crates/asmlings" target="_blank" rel="noopener noreferrer">crates.io</a></li>
