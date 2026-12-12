@@ -5,20 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- ── Primary SEO ── -->
-  <title>ASMLings — Learn Intel 8086 Assembly Through 37 Interactive Exercises</title>
-  <meta name="description" content="ASMLings is an interactive Intel 8086 assembly sandbox powered by Rust, Unicorn Engine, and NASM. Solve 37 progressive exercises with instant programmatic verification and 3-tier hints. Inspired by Rustlings." />
+  <title>ASMLings — Learn Intel 8086 Assembly (37 Interactive Exercises)</title>
+  <meta name="description" content="Learn Intel 8086 assembly through 37 interactive exercises powered by Rust, Unicorn Engine, and NASM. Instant register/memory tests and 3-tier hints." />
   <meta name="keywords" content="assembly, x86, Intel 8086, asm, learning, sandbox, Rust, Unicorn emulator, NASM, education, rustlings" />
   <meta name="author" content="Giacomo Folli" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#0c0e0f" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="application-name" content="ASMLings" />
   <link rel="canonical" href="https://giacomo-folli.github.io/asmlings/" />
 
   <!-- ── Open Graph ── -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ASMLings" />
-  <meta property="og:title" content="ASMLings — Learn Intel 8086 Assembly Through 37 Interactive Exercises" />
-  <meta property="og:description" content="An interactive Intel 8086 assembly sandbox powered by Rust, Unicorn Engine, and NASM. Write assembly, save the file, get instant terminal feedback and progressive hints." />
+  <meta property="og:title" content="ASMLings — Learn Intel 8086 Assembly (37 Interactive Exercises)" />
+  <meta property="og:description" content="Learn Intel 8086 assembly through 37 interactive exercises powered by Rust, Unicorn Engine, and NASM. Instant register/memory tests and 3-tier hints." />
   <meta property="og:url" content="https://giacomo-folli.github.io/asmlings/" />
   <meta property="og:image" content="https://opengraph.githubassets.com/fe856b963bf9a790f7439df5a74e3f7c4bbe4bf23bca080b8da80c643833fd64/giacomo-folli/asmlings" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:alt" content="ASMLings — Intel 8086 assembly learning sandbox" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="600" />
@@ -28,7 +32,8 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@giacomo_folli" />
   <meta name="twitter:creator" content="@giacomo_folli" />
-  <meta name="twitter:title" content="ASMLings — Learn Intel 8086 Assembly Through 37 Interactive Exercises" />
+  <meta name="twitter:url" content="https://giacomo-folli.github.io/asmlings/" />
+  <meta name="twitter:title" content="ASMLings — Learn Intel 8086 Assembly (37 Interactive Exercises)" />
   <meta name="twitter:description" content="37 interactive Intel 8086 assembly exercises powered by Rust & Unicorn Engine. Write code, save, verify registers, flags & memory instantly." />
   <meta name="twitter:image" content="https://opengraph.githubassets.com/fe856b963bf9a790f7439df5a74e3f7c4bbe4bf23bca080b8da80c643833fd64/giacomo-folli/asmlings" />
   <meta name="twitter:image:alt" content="ASMLings — Intel 8086 assembly learning sandbox" />
@@ -37,23 +42,116 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "ASMLings",
-    "softwareVersion": "0.1.12",
-    "description": "A lightweight, interactive educational sandbox with 37 Intel 8086 assembly exercises powered by a Rust and Unicorn Engine emulator runner.",
-    "url": "https://giacomo-folli.github.io/asmlings/",
-    "applicationCategory": "DeveloperApplication",
-    "operatingSystem": "Windows, macOS, Linux",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "license": "https://opensource.org/licenses/MIT",
-    "author": {
-      "@type": "Person",
-      "name": "Giacomo Folli",
-      "url": "https://github.com/giacomo-folli"
-    },
-    "codeRepository": "https://github.com/giacomo-folli/asmlings",
-    "programmingLanguage": ["Rust", "Assembly"],
-    "keywords": "assembly, x86, Intel 8086, Rust, Unicorn, emulator, NASM, education"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://giacomo-folli.github.io/asmlings/#website",
+        "url": "https://giacomo-folli.github.io/asmlings/",
+        "name": "ASMLings",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Person",
+          "name": "Giacomo Folli",
+          "url": "https://github.com/giacomo-folli"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://giacomo-folli.github.io/asmlings/#software",
+        "name": "ASMLings",
+        "softwareVersion": "0.1.12",
+        "description": "A lightweight, interactive educational sandbox with 37 Intel 8086 assembly exercises powered by a Rust and Unicorn Engine emulator runner.",
+        "url": "https://giacomo-folli.github.io/asmlings/",
+        "image": "https://opengraph.githubassets.com/fe856b963bf9a790f7439df5a74e3f7c4bbe4bf23bca080b8da80c643833fd64/giacomo-folli/asmlings",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows, macOS, Linux",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "license": "https://opensource.org/licenses/MIT",
+        "downloadUrl": "https://github.com/giacomo-folli/asmlings/releases",
+        "installUrl": "https://crates.io/crates/asmlings",
+        "author": {
+          "@type": "Person",
+          "name": "Giacomo Folli",
+          "url": "https://github.com/giacomo-folli"
+        },
+        "codeRepository": "https://github.com/giacomo-folli/asmlings",
+        "programmingLanguage": ["Rust", "Assembly"],
+        "keywords": "assembly, x86, Intel 8086, Rust, Unicorn, emulator, NASM, education",
+        "featureList": [
+          "37 progressive Intel 8086 assembly exercises",
+          "Live file-watching terminal runner",
+          "Sandboxed 64 KB Unicorn Engine CPU emulation",
+          "Programmatic register, CPU flag, and memory test suites",
+          "3-tier progressive hints for every exercise"
+        ]
+      },
+      {
+        "@type": "LearningResource",
+        "@id": "https://giacomo-folli.github.io/asmlings/#curriculum",
+        "name": "ASMLings 37-Exercise Intel 8086 Assembly Track",
+        "description": "Hands-on 16-bit Intel 8086 assembly curriculum covering registers, arithmetic, bitwise operations, control flow, memory, stack frames, subroutines, and C-string algorithms.",
+        "url": "https://giacomo-folli.github.io/asmlings/#curriculum",
+        "educationalLevel": "Beginner to Intermediate",
+        "learningResourceType": "Interactive Exercise",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "teaches": [
+          "Intel 8086 registers and arithmetic",
+          "Bitwise operations and bit shifts",
+          "Control flow, branching, and CPU flags",
+          "Real-mode memory addressing and stack frames",
+          "Reusable subroutines with CALL and RET",
+          "16-bit assembly algorithms and C-string manipulation"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://giacomo-folli.github.io/asmlings/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ASMLings a replacement for NASM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ASMLings uses NASM internally to assemble your code into raw 16-bit machine code, then executes it inside a sandboxed Unicorn Engine emulator so you can focus on learning instructions instead of build pipelines."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this suitable for beginners?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You only need basic programming experience. Exercises start with a single mov ax, 0x1337 and build gradually—and every exercise has 3 progressive hint tiers if you hit a wall."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why Intel 8086 instead of modern x86-64?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The 16-bit 8086 has a compact, approachable register set (AX, BX, CX, DX, SI, DI, SP, BP) and clean real-mode memory addressing, making CPU fundamentals much easier to grasp before moving to 64-bit systems."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get new exercises when ASMLings updates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Update the binary and run asmlings init inside your existing workspace. It extracts only missing exercise files and preserves your progress and solutions. Use asmlings init --force if you ever want a clean slate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are my solutions verified?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each exercise is backed by a Rust programmatic test suite that pre-loads registers or memory, executes your assembled code in a fresh 64 KB Unicorn instance (capped at 10,000 instructions to catch infinite loops), and asserts registers, CPU flags, memory words, or null-terminated C strings across multiple cases."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -116,6 +214,45 @@
       );
       pointer-events: none;
       z-index: 999;
+    }
+
+    #cyberBg {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      display: block;
+    }
+
+    main,
+    header.hero,
+    section,
+    hr.divider,
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: -120px;
+      left: 1rem;
+      z-index: 200;
+      padding: 0.6rem 1rem;
+      background: var(--green);
+      color: #0b0e0f;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: top 0.15s;
+    }
+
+    .skip-link:focus {
+      top: 0.75rem;
     }
 
     :focus-visible {
@@ -1421,9 +1558,11 @@
   </style>
 </head>
 <body>
+<canvas id="cyberBg" aria-hidden="true"></canvas>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav>
+<nav aria-label="Primary navigation">
   <a href="#" class="nav-logo" aria-label="ASMLings home"><span>⚙</span><span>ASM<span class="dim">lings</span></span></a>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
   <ul class="nav-links" id="navLinks">
@@ -1438,6 +1577,7 @@
 </nav>
 
 <!-- HERO -->
+<main id="main-content">
 <header class="hero">
   <div class="hero-copy">
     <div class="hero-badge">v0.1.12 · 37 Exercises · Intel 8086</div>
@@ -1553,6 +1693,11 @@
   </div>
 
   <div class="curriculum-grid" id="curriculumGrid"></div>
+  <noscript>
+    <p class="section-desc" style="margin-top: 1rem;">
+      Tracks: Registers &amp; Arithmetic (MOV, ADD/SUB, MUL/DIV, XCHG), Bitwise &amp; Shifts (AND/OR/XOR, TEST, SHL/SHR/ROL), Control Flow &amp; Flags (CMP/JMP/JNZ, Carry &amp; Sign flags), Memory &amp; Stack (PUSH/POP, CALL/RET, stack frames), and Algorithms &amp; Strings (max, popcount, vector merge, C-string manipulation).
+    </p>
+  </noscript>
 
   <div class="curriculum-foot">
     <span>Every exercise includes 3 progressive hints (nudge → approach → worked example) and is covered by automated E2E tests.</span>
@@ -1829,7 +1974,7 @@
 <hr class="divider" />
 
 <!-- SHARE / CTA -->
-<section>
+<section id="share">
   <div class="cta-section">
     <div class="section-kicker" style="margin-bottom:0">Share</div>
     <h2>Know someone learning assembly?</h2>
@@ -1848,6 +1993,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer>
@@ -2202,6 +2348,545 @@
   });
 
   renderCurriculum('all');
+
+  /* ── CYBERPUNK 8086 BUS & TRACE BACKGROUND ── */
+  (() => {
+    const canvas = document.getElementById('cyberBg');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const SNIPPETS = [
+      'MOV AX,BX', 'XOR DX,DX', 'INT 21h', 'PUSH BP', 'POP CX',
+      'SHL AX,1', 'CMP SI,DI', 'JNZ 010Ah', 'ADD SP,4', 'RET',
+      'CS:IP', '0x04F2', '0x8086', 'ZF=1', 'CF=0'
+    ];
+    const MAX_PULSES = 18;
+    const PROXIMITY_RADIUS = 170;
+    const CURSOR_THROTTLE_MS = 420;
+
+    let width = 0;
+    let height = 0;
+    let dpr = 1;
+    let grid = 64;
+    let rafId = null;
+    let lastTime = 0;
+    let lastCursorSpawn = 0;
+    let lastCursorKey = '';
+
+    const pointer = { x: -9999, y: -9999, active: false };
+    const pulses = [];
+    const nodeFlashes = [];
+    const labels = [];
+
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let isReducedMotion = reducedMotionQuery.matches;
+
+    function rand(min, max) {
+      return min + Math.random() * (max - min);
+    }
+
+    function pick(arr) {
+      return arr[Math.floor(Math.random() * arr.length)];
+    }
+
+    function getTargetAmbientCount() {
+      return Math.min(11, Math.max(5, Math.floor(width / 150)));
+    }
+
+    function getMaxLabels() {
+      return width < 700 ? 2 : 3;
+    }
+
+    function getScrollOffsetY() {
+      return (window.scrollY * 0.14) % grid;
+    }
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = window.innerWidth;
+      height = window.innerHeight;
+      grid = width < 700 ? 56 : 64;
+
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      canvas.style.width = `${width}px`;
+      canvas.style.height = `${height}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      if (isReducedMotion) {
+        drawStaticFrame();
+      }
+    }
+
+    function spawnNodeFlash(x, y, maxRadius, maxAlpha) {
+      if (nodeFlashes.length > 24) nodeFlashes.shift();
+      nodeFlashes.push({
+        x,
+        y,
+        age: 0,
+        duration: 0.55,
+        minRadius: 2,
+        maxRadius: maxRadius || 7,
+        maxAlpha: maxAlpha || 0.24
+      });
+    }
+
+    function spawnLabel(x, y) {
+      if (labels.length >= getMaxLabels()) return;
+      const clampedX = Math.max(16, Math.min(width - 96, x + 7));
+      const clampedY = Math.max(70, Math.min(height - 16, y - 6));
+      labels.push({
+        text: pick(SNIPPETS),
+        x: clampedX,
+        y: clampedY,
+        age: 0,
+        duration: rand(1.8, 2.6),
+        maxAlpha: rand(0.11, 0.15)
+      });
+    }
+
+    function createPulse(opts = {}) {
+      if (pulses.length >= MAX_PULSES) return null;
+      const cols = Math.max(2, Math.floor(width / grid));
+      const rows = Math.max(2, Math.floor(height / grid));
+      const offsetY = getScrollOffsetY();
+
+      const dir = opts.dir || (Math.random() < 0.5 ? 'h' : 'v');
+      const sign = opts.sign || (Math.random() < 0.5 ? 1 : -1);
+      let x = opts.x;
+      let y = opts.y;
+
+      if (x === undefined || y === undefined) {
+        if (dir === 'h') {
+          const row = Math.floor(Math.random() * (rows + 1));
+          y = row * grid + offsetY;
+          x = opts.fromIntersection
+            ? Math.floor(Math.random() * (cols + 1)) * grid
+            : (sign > 0 ? -rand(0, 60) : width + rand(0, 60));
+        } else {
+          const col = Math.floor(Math.random() * (cols + 1));
+          x = col * grid;
+          y = opts.fromIntersection
+            ? Math.floor(Math.random() * (rows + 1)) * grid + offsetY
+            : (sign > 0 ? -rand(0, 60) : height + rand(0, 60));
+        }
+      }
+
+      const pulse = {
+        dir,
+        sign,
+        x,
+        y,
+        speed: opts.speed || rand(65, 135),
+        tail: opts.tail || rand(90, 210),
+        alpha: opts.alpha || rand(0.22, 0.36),
+        turns: 0,
+        lastGridIndex: null
+      };
+
+      if (dir === 'h') {
+        pulse.lastGridIndex = Math.round(x / grid);
+      } else {
+        pulse.lastGridIndex = Math.round((y - offsetY) / grid);
+      }
+
+      pulses.push(pulse);
+      return pulse;
+    }
+
+    function seedInitialPulses() {
+      pulses.length = 0;
+      const target = getTargetAmbientCount();
+      for (let i = 0; i < target; i++) {
+        createPulse({ fromIntersection: Math.random() < 0.65 });
+      }
+    }
+
+    function drawGridAndProximity() {
+      const offsetY = getScrollOffsetY();
+      const cols = Math.ceil(width / grid) + 1;
+      const rows = Math.ceil(height / grid) + 1;
+
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = 'rgba(57, 255, 135, 0.03)';
+      ctx.beginPath();
+      for (let c = 0; c <= cols; c++) {
+        const x = c * grid + 0.5;
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, height);
+      }
+      for (let r = -1; r <= rows; r++) {
+        const y = r * grid + offsetY + 0.5;
+        ctx.moveTo(0, y);
+        ctx.lineTo(width, y);
+      }
+      ctx.stroke();
+
+      // Sparse PCB via markers
+      ctx.strokeStyle = 'rgba(57, 255, 135, 0.065)';
+      ctx.lineWidth = 1;
+      for (let c = 0; c <= cols; c++) {
+        for (let r = -1; r <= rows; r++) {
+          if ((c + r) % 4 !== 0) continue;
+          const vx = c * grid;
+          const vy = r * grid + offsetY;
+          ctx.beginPath();
+          ctx.arc(vx, vy, 1.5, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+      }
+
+      if (!pointer.active) return;
+
+      // Proximity illumination on nearby grid lines & intersections
+      const minCol = Math.max(0, Math.floor((pointer.x - PROXIMITY_RADIUS) / grid));
+      const maxCol = Math.min(cols, Math.ceil((pointer.x + PROXIMITY_RADIUS) / grid));
+      const minRow = Math.floor((pointer.y - PROXIMITY_RADIUS - offsetY) / grid);
+      const maxRow = Math.ceil((pointer.y + PROXIMITY_RADIUS - offsetY) / grid);
+
+      for (let c = minCol; c <= maxCol; c++) {
+        const gx = c * grid;
+        const dx = Math.abs(gx - pointer.x);
+        if (dx > PROXIMITY_RADIUS) continue;
+        const falloff = Math.pow(1 - dx / PROXIMITY_RADIUS, 1.6);
+        const segSpan = Math.sqrt(Math.max(0, PROXIMITY_RADIUS * PROXIMITY_RADIUS - dx * dx));
+        const y1 = Math.max(0, pointer.y - segSpan);
+        const y2 = Math.min(height, pointer.y + segSpan);
+        const grad = ctx.createLinearGradient(gx, y1, gx, y2);
+        grad.addColorStop(0, 'rgba(57, 255, 135, 0)');
+        grad.addColorStop(0.5, `rgba(57, 255, 135, ${(falloff * 0.16).toFixed(3)})`);
+        grad.addColorStop(1, 'rgba(57, 255, 135, 0)');
+        ctx.strokeStyle = grad;
+        ctx.beginPath();
+        ctx.moveTo(gx + 0.5, y1);
+        ctx.lineTo(gx + 0.5, y2);
+        ctx.stroke();
+      }
+
+      for (let r = minRow; r <= maxRow; r++) {
+        const gy = r * grid + offsetY;
+        const dy = Math.abs(gy - pointer.y);
+        if (dy > PROXIMITY_RADIUS) continue;
+        const falloff = Math.pow(1 - dy / PROXIMITY_RADIUS, 1.6);
+        const segSpan = Math.sqrt(Math.max(0, PROXIMITY_RADIUS * PROXIMITY_RADIUS - dy * dy));
+        const x1 = Math.max(0, pointer.x - segSpan);
+        const x2 = Math.min(width, pointer.x + segSpan);
+        const grad = ctx.createLinearGradient(x1, gy, x2, gy);
+        grad.addColorStop(0, 'rgba(57, 255, 135, 0)');
+        grad.addColorStop(0.5, `rgba(57, 255, 135, ${(falloff * 0.16).toFixed(3)})`);
+        grad.addColorStop(1, 'rgba(57, 255, 135, 0)');
+        ctx.strokeStyle = grad;
+        ctx.beginPath();
+        ctx.moveTo(x1, gy + 0.5);
+        ctx.lineTo(x2, gy + 0.5);
+        ctx.stroke();
+      }
+
+      for (let c = minCol; c <= maxCol; c++) {
+        const gx = c * grid;
+        for (let r = minRow; r <= maxRow; r++) {
+          const gy = r * grid + offsetY;
+          const dist = Math.hypot(gx - pointer.x, gy - pointer.y);
+          if (dist > PROXIMITY_RADIUS) continue;
+          const falloff = Math.pow(1 - dist / PROXIMITY_RADIUS, 1.5);
+          ctx.fillStyle = `rgba(57, 255, 135, ${(falloff * 0.28).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(gx, gy, 2, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+    }
+
+    function updateAndDrawPulses(dt) {
+      const offsetY = getScrollOffsetY();
+      const targetAmbient = getTargetAmbientCount();
+      while (pulses.length < targetAmbient) {
+        createPulse();
+      }
+
+      for (let i = pulses.length - 1; i >= 0; i--) {
+        const p = pulses[i];
+        const step = p.speed * p.sign * dt;
+
+        if (p.dir === 'h') {
+          p.x += step;
+          const colIdx = Math.floor(p.x / grid);
+          const nearIdx = Math.round(p.x / grid);
+          const ix = nearIdx * grid;
+          if (
+            nearIdx !== p.lastGridIndex &&
+            Math.abs(p.x - ix) < Math.max(4, p.speed * dt * 1.1) &&
+            ix > 20 && ix < width - 20
+          ) {
+            p.lastGridIndex = nearIdx;
+            if (p.turns < 2 && Math.random() < 0.12) {
+              p.x = ix;
+              p.dir = 'v';
+              p.sign = Math.random() < 0.5 ? 1 : -1;
+              p.turns += 1;
+              p.lastGridIndex = Math.round((p.y - offsetY) / grid);
+              spawnNodeFlash(p.x, p.y, 7, 0.22);
+              if (Math.random() < 0.35) spawnLabel(p.x, p.y);
+            }
+          }
+          if (
+            (p.sign > 0 && p.x - p.tail > width + 40) ||
+            (p.sign < 0 && p.x + p.tail < -40) ||
+            colIdx < -1000
+          ) {
+            pulses.splice(i, 1);
+            continue;
+          }
+        } else {
+          p.y += step;
+          const nearIdx = Math.round((p.y - offsetY) / grid);
+          const iy = nearIdx * grid + offsetY;
+          if (
+            nearIdx !== p.lastGridIndex &&
+            Math.abs(p.y - iy) < Math.max(4, p.speed * dt * 1.1) &&
+            iy > 20 && iy < height - 20
+          ) {
+            p.lastGridIndex = nearIdx;
+            if (p.turns < 2 && Math.random() < 0.12) {
+              p.y = iy;
+              p.dir = 'h';
+              p.sign = Math.random() < 0.5 ? 1 : -1;
+              p.turns += 1;
+              p.lastGridIndex = Math.round(p.x / grid);
+              spawnNodeFlash(p.x, p.y, 7, 0.22);
+              if (Math.random() < 0.35) spawnLabel(p.x, p.y);
+            }
+          }
+          if (
+            (p.sign > 0 && p.y - p.tail > height + 40) ||
+            (p.sign < 0 && p.y + p.tail < -40)
+          ) {
+            pulses.splice(i, 1);
+            continue;
+          }
+        }
+
+        // Render pulse trail + leading spark
+        const tx = p.dir === 'h' ? p.x - p.sign * p.tail : p.x;
+        const ty = p.dir === 'v' ? p.y - p.sign * p.tail : p.y;
+
+        const grad = ctx.createLinearGradient(tx, ty, p.x, p.y);
+        grad.addColorStop(0, 'rgba(57, 255, 135, 0)');
+        grad.addColorStop(0.7, `rgba(57, 255, 135, ${(p.alpha * 0.45).toFixed(3)})`);
+        grad.addColorStop(1, `rgba(57, 255, 135, ${p.alpha.toFixed(3)})`);
+
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = 1.25;
+        ctx.beginPath();
+        ctx.moveTo(tx, ty);
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+
+        // Soft radial halo around spark
+        const halo = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, 9);
+        halo.addColorStop(0, `rgba(57, 255, 135, ${(p.alpha * 0.35).toFixed(3)})`);
+        halo.addColorStop(1, 'rgba(57, 255, 135, 0)');
+        ctx.fillStyle = halo;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 9, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Leading spark dot
+        ctx.fillStyle = `rgba(140, 255, 185, ${Math.min(0.95, p.alpha * 1.45).toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 1.8, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function updateAndDrawNodeFlashes(dt) {
+      for (let i = nodeFlashes.length - 1; i >= 0; i--) {
+        const f = nodeFlashes[i];
+        f.age += dt;
+        if (f.age >= f.duration) {
+          nodeFlashes.splice(i, 1);
+          continue;
+        }
+        const t = f.age / f.duration;
+        const r = f.minRadius + (f.maxRadius - f.minRadius) * t;
+        const alpha = f.maxAlpha * (1 - t);
+        ctx.strokeStyle = `rgba(57, 255, 135, ${alpha.toFixed(3)})`;
+        ctx.lineWidth = 1.1;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, r, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+    }
+
+    function updateAndDrawLabels(dt) {
+      ctx.font = '10px "IBM Plex Mono", ui-monospace, monospace';
+      ctx.textBaseline = 'bottom';
+      for (let i = labels.length - 1; i >= 0; i--) {
+        const lbl = labels[i];
+        lbl.age += dt;
+        if (lbl.age >= lbl.duration) {
+          labels.splice(i, 1);
+          continue;
+        }
+        const t = lbl.age / lbl.duration;
+        const envelope = t < 0.2 ? t / 0.2 : t > 0.7 ? (1 - t) / 0.3 : 1;
+        const alpha = lbl.maxAlpha * Math.max(0, envelope);
+        ctx.fillStyle = `rgba(57, 255, 135, ${alpha.toFixed(3)})`;
+        ctx.fillText(lbl.text, lbl.x, lbl.y);
+      }
+    }
+
+    function drawStaticFrame() {
+      ctx.clearRect(0, 0, width, height);
+      drawGridAndProximity();
+
+      // Subtle static trace segments for reduced-motion mode
+      const offsetY = getScrollOffsetY();
+      const samples = [
+        { x1: grid * 2, y1: grid * 3 + offsetY, x2: grid * 4, y2: grid * 3 + offsetY },
+        { x1: Math.max(grid * 2, width - grid * 5), y1: grid * 2 + offsetY, x2: Math.max(grid * 2, width - grid * 5), y2: grid * 4 + offsetY }
+      ];
+      ctx.strokeStyle = 'rgba(57, 255, 135, 0.14)';
+      ctx.lineWidth = 1.25;
+      samples.forEach(s => {
+        ctx.beginPath();
+        ctx.moveTo(s.x1, s.y1);
+        ctx.lineTo(s.x2, s.y2);
+        ctx.stroke();
+      });
+    }
+
+    function frame(now) {
+      if (isReducedMotion || document.hidden) {
+        rafId = null;
+        return;
+      }
+      const dt = lastTime ? Math.min((now - lastTime) / 1000, 0.05) : 0.016;
+      lastTime = now;
+
+      ctx.clearRect(0, 0, width, height);
+      drawGridAndProximity();
+      updateAndDrawPulses(dt);
+      updateAndDrawNodeFlashes(dt);
+      updateAndDrawLabels(dt);
+
+      rafId = window.requestAnimationFrame(frame);
+    }
+
+    function startLoop() {
+      if (isReducedMotion || document.hidden || rafId !== null) return;
+      lastTime = 0;
+      rafId = window.requestAnimationFrame(frame);
+    }
+
+    function stopLoop() {
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+    }
+
+    window.addEventListener('resize', resize, { passive: true });
+
+    window.addEventListener('mousemove', (e) => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
+      pointer.active = true;
+
+      if (isReducedMotion) return;
+      const offsetY = getScrollOffsetY();
+      const col = Math.round(e.clientX / grid);
+      const row = Math.round((e.clientY - offsetY) / grid);
+      const key = `${col}:${row}`;
+      const now = performance.now();
+      if (key !== lastCursorKey && now - lastCursorSpawn >= CURSOR_THROTTLE_MS) {
+        lastCursorKey = key;
+        lastCursorSpawn = now;
+        const ix = col * grid;
+        const iy = row * grid + offsetY;
+        createPulse({
+          dir: Math.random() < 0.5 ? 'h' : 'v',
+          sign: Math.random() < 0.5 ? 1 : -1,
+          x: ix,
+          y: iy,
+          alpha: rand(0.24, 0.34),
+          tail: rand(95, 160)
+        });
+      }
+    }, { passive: true });
+
+    window.addEventListener('mouseleave', () => {
+      pointer.active = false;
+      pointer.x = -9999;
+      pointer.y = -9999;
+    }, { passive: true });
+
+    window.addEventListener('click', (e) => {
+      if (isReducedMotion) return;
+      const offsetY = getScrollOffsetY();
+      const ix = Math.round(e.clientX / grid) * grid;
+      const iy = Math.round((e.clientY - offsetY) / grid) * grid + offsetY;
+      spawnNodeFlash(ix, iy, 16, 0.3);
+      spawnLabel(ix, iy);
+
+      const dirs = [
+        { dir: 'h', sign: 1 },
+        { dir: 'h', sign: -1 },
+        { dir: 'v', sign: 1 },
+        { dir: 'v', sign: -1 }
+      ];
+      // Shuffle and emit 2-3 orthogonal pulses
+      for (let i = dirs.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [dirs[i], dirs[j]] = [dirs[j], dirs[i]];
+      }
+      const count = 2 + (Math.random() < 0.5 ? 1 : 0);
+      for (let i = 0; i < count; i++) {
+        createPulse({
+          dir: dirs[i].dir,
+          sign: dirs[i].sign,
+          x: ix,
+          y: iy,
+          speed: rand(90, 150),
+          tail: rand(100, 180),
+          alpha: rand(0.26, 0.36)
+        });
+      }
+    }, { passive: true });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        stopLoop();
+      } else if (!isReducedMotion) {
+        startLoop();
+      }
+    });
+
+    const handleMotionChange = (e) => {
+      isReducedMotion = e.matches;
+      if (isReducedMotion) {
+        stopLoop();
+        drawStaticFrame();
+      } else {
+        seedInitialPulses();
+        startLoop();
+      }
+    };
+    if (typeof reducedMotionQuery.addEventListener === 'function') {
+      reducedMotionQuery.addEventListener('change', handleMotionChange);
+    } else if (typeof reducedMotionQuery.addListener === 'function') {
+      reducedMotionQuery.addListener(handleMotionChange);
+    }
+
+    resize();
+    if (isReducedMotion) {
+      drawStaticFrame();
+    } else {
+      seedInitialPulses();
+      startLoop();
+    }
+  })();
 </script>
 </body>
 </html>
